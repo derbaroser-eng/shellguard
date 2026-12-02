@@ -109,7 +109,7 @@ OK</pre>
   <h2>Install &amp; use</h2>
   <pre id="install">pip install https://github.com/derbaroser-eng/shellguard-lib/releases/download/v1.5.1/shellguard-1.5.1-py3-none-any.whl</pre>
   <p>The <code>shellguard</code> name on PyPI is an unrelated package, so install from the release asset above (or clone <code>shellguard-lib</code>). The <code>sg</code> alias is not published.
-  <p>Paying buyers are fulfilled automatically: the EUR49 checkout emits a Stripe <code>checkout.session.completed</code> event, and <code>sg deliver</code> turns it into a signed, order-bound license key plus the delivery email. Same order, same key &mdash; a retried webhook cannot mint a second key.</p>
+  <p>The checkout sends you straight to a delivery page with the source, the test suite and the integration guide. Your licence key is signed server-side and bound to the order, so it cannot be guessed or shared, and it reaches you by email within one business day; reply to the receipt if it has not arrived.</p>
 
   <h2>License &amp; delivery</h2>
   <p>EUR49 one-time. MIT license. You receive the full source, the 144-test suite, and a short integration guide. Delivery is automatic and offline: <code>sg deliver --session event.json --secret SECRET --min-cents 4900 --currency EUR</code>. No subscription, no cloud, no data leaves your machine.</p>
